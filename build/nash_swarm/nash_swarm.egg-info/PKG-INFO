@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: nash_swarm
+Version: 0.1.0
+Summary: EKF + Nash task allocation formation demo
+Maintainer: HS
+Maintainer-email: hs@example.com
+License: MIT
+Requires-Dist: setuptools

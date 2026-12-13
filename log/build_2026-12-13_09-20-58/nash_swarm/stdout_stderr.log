@@ -1,0 +1,48 @@
+running egg_info
+creating ../../build/nash_swarm/nash_swarm.egg-info
+writing ../../build/nash_swarm/nash_swarm.egg-info/PKG-INFO
+writing dependency_links to ../../build/nash_swarm/nash_swarm.egg-info/dependency_links.txt
+writing entry points to ../../build/nash_swarm/nash_swarm.egg-info/entry_points.txt
+writing requirements to ../../build/nash_swarm/nash_swarm.egg-info/requires.txt
+writing top-level names to ../../build/nash_swarm/nash_swarm.egg-info/top_level.txt
+writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+reading manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/game_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/__init__.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/sim_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/core.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/monitor_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+copying nash_swarm/robot_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+running install
+running install_lib
+creating /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/game_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/__init__.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/sim_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/core.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/monitor_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/robot_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/game_node.py to game_node.cpython-310.pyc
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/sim_node.py to sim_node.cpython-310.pyc
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/core.py to core.cpython-310.pyc
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/monitor_node.py to monitor_node.cpython-310.pyc
+byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/robot_node.py to robot_node.cpython-310.pyc
+running install_data
+creating /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages
+copying resource/nash_swarm -> /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages
+copying package.xml -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm
+creating /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch
+copying launch/demo.launch.py -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch
+running install_egg_info
+Copying ../../build/nash_swarm/nash_swarm.egg-info to /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm-0.1.0-py3.10.egg-info
+running install_scripts
+Installing game_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+Installing monitor_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+Installing robot_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+Installing sim_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+writing list of installed files to '/home/hs/nash_ws/build/nash_swarm/install.log'

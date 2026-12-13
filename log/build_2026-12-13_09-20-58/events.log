@@ -1,0 +1,104 @@
+[0.000000] (-) TimerEvent: {}
+[0.002140] (nash_swarm) JobQueued: {'identifier': 'nash_swarm', 'dependencies': OrderedDict()}
+[0.002264] (nash_swarm) JobStarted: {'identifier': 'nash_swarm'}
+[0.099098] (-) TimerEvent: {}
+[0.199663] (-) TimerEvent: {}
+[0.300367] (-) TimerEvent: {}
+[0.401113] (-) TimerEvent: {}
+[0.501830] (-) TimerEvent: {}
+[0.602567] (-) TimerEvent: {}
+[0.703365] (-) TimerEvent: {}
+[0.804173] (-) TimerEvent: {}
+[0.905019] (-) TimerEvent: {}
+[1.005720] (-) TimerEvent: {}
+[1.106319] (-) TimerEvent: {}
+[1.206870] (-) TimerEvent: {}
+[1.307450] (-) TimerEvent: {}
+[1.408042] (-) TimerEvent: {}
+[1.508684] (-) TimerEvent: {}
+[1.609372] (-) TimerEvent: {}
+[1.710229] (-) TimerEvent: {}
+[1.810899] (-) TimerEvent: {}
+[1.911590] (-) TimerEvent: {}
+[2.013865] (-) TimerEvent: {}
+[2.114684] (-) TimerEvent: {}
+[2.215507] (-) TimerEvent: {}
+[2.316282] (-) TimerEvent: {}
+[2.416873] (-) TimerEvent: {}
+[2.517548] (-) TimerEvent: {}
+[2.618289] (-) TimerEvent: {}
+[2.718886] (-) TimerEvent: {}
+[2.819491] (-) TimerEvent: {}
+[2.920241] (-) TimerEvent: {}
+[3.020800] (-) TimerEvent: {}
+[3.121308] (-) TimerEvent: {}
+[3.222068] (nash_swarm) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/nash_swarm', 'build', '--build-base', '/home/hs/nash_ws/build/nash_swarm/build', 'install', '--record', '/home/hs/nash_ws/build/nash_swarm/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hs/nash_ws/src/nash_swarm', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'hs', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/hs', 'OLDPWD': '/home/hs', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/hs/.nvm/versions/node/v18.20.7/bin', 'NVM_INC': '/home/hs/.nvm/versions/node/v18.20.7/include/node', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '4969', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/hs/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'hs', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hs', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/humble/bin:/home/hs/.nvm/versions/node/v18.20.7/bin:/usr/lib/ccache:/home/hs/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/hs/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/HS:@/tmp/.ICE-unix/1688,unix/HS:/tmp/.ICE-unix/1688', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0f84ccbd_2bcf_4feb_b8f0_0f1143ee8e10', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_IN', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.E9F5Z3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.124', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hs/nash_ws/build/nash_swarm', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/home/hs/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/hs/nash_ws/build/nash_swarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[3.231616] (-) TimerEvent: {}
+[3.332115] (-) TimerEvent: {}
+[3.432638] (-) TimerEvent: {}
+[3.533125] (-) TimerEvent: {}
+[3.633578] (-) TimerEvent: {}
+[3.734091] (-) TimerEvent: {}
+[3.834621] (-) TimerEvent: {}
+[3.935131] (-) TimerEvent: {}
+[4.005249] (nash_swarm) StdoutLine: {'line': b'running egg_info\n'}
+[4.035315] (-) TimerEvent: {}
+[4.054038] (nash_swarm) StdoutLine: {'line': b'creating ../../build/nash_swarm/nash_swarm.egg-info\n'}
+[4.054588] (nash_swarm) StdoutLine: {'line': b'writing ../../build/nash_swarm/nash_swarm.egg-info/PKG-INFO\n'}
+[4.055665] (nash_swarm) StdoutLine: {'line': b'writing dependency_links to ../../build/nash_swarm/nash_swarm.egg-info/dependency_links.txt\n'}
+[4.056335] (nash_swarm) StdoutLine: {'line': b'writing entry points to ../../build/nash_swarm/nash_swarm.egg-info/entry_points.txt\n'}
+[4.056878] (nash_swarm) StdoutLine: {'line': b'writing requirements to ../../build/nash_swarm/nash_swarm.egg-info/requires.txt\n'}
+[4.057400] (nash_swarm) StdoutLine: {'line': b'writing top-level names to ../../build/nash_swarm/nash_swarm.egg-info/top_level.txt\n'}
+[4.057898] (nash_swarm) StdoutLine: {'line': b"writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'\n"}
+[4.135515] (-) TimerEvent: {}
+[4.178817] (nash_swarm) StdoutLine: {'line': b"reading manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'\n"}
+[4.183581] (nash_swarm) StdoutLine: {'line': b"writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'\n"}
+[4.184369] (nash_swarm) StdoutLine: {'line': b'running build\n'}
+[4.184786] (nash_swarm) StdoutLine: {'line': b'running build_py\n'}
+[4.185326] (nash_swarm) StdoutLine: {'line': b'creating /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.185928] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/game_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.186627] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/__init__.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.187247] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/sim_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.187945] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/core.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.188569] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/monitor_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.189140] (nash_swarm) StdoutLine: {'line': b'copying nash_swarm/robot_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm\n'}
+[4.190562] (nash_swarm) StdoutLine: {'line': b'running install\n'}
+[4.208832] (nash_swarm) StdoutLine: {'line': b'running install_lib\n'}
+[4.235687] (-) TimerEvent: {}
+[4.258370] (nash_swarm) StdoutLine: {'line': b'creating /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.258869] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/game_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.259290] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/__init__.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.259674] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/sim_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.260147] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/core.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.260616] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/monitor_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.261001] (nash_swarm) StdoutLine: {'line': b'copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/robot_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm\n'}
+[4.262359] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/game_node.py to game_node.cpython-310.pyc\n'}
+[4.265879] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/__init__.py to __init__.cpython-310.pyc\n'}
+[4.266429] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/sim_node.py to sim_node.cpython-310.pyc\n'}
+[4.269312] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/core.py to core.cpython-310.pyc\n'}
+[4.274307] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/monitor_node.py to monitor_node.cpython-310.pyc\n'}
+[4.278105] (nash_swarm) StdoutLine: {'line': b'byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/robot_node.py to robot_node.cpython-310.pyc\n'}
+[4.280777] (nash_swarm) StdoutLine: {'line': b'running install_data\n'}
+[4.281549] (nash_swarm) StdoutLine: {'line': b'creating /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages\n'}
+[4.282353] (nash_swarm) StdoutLine: {'line': b'copying resource/nash_swarm -> /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages\n'}
+[4.283559] (nash_swarm) StdoutLine: {'line': b'copying package.xml -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm\n'}
+[4.284244] (nash_swarm) StdoutLine: {'line': b'creating /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch\n'}
+[4.284995] (nash_swarm) StdoutLine: {'line': b'copying launch/demo.launch.py -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch\n'}
+[4.285388] (nash_swarm) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.335840] (-) TimerEvent: {}
+[4.341046] (nash_swarm) StdoutLine: {'line': b'Copying ../../build/nash_swarm/nash_swarm.egg-info to /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm-0.1.0-py3.10.egg-info\n'}
+[4.343483] (nash_swarm) StdoutLine: {'line': b'running install_scripts\n'}
+[4.436006] (-) TimerEvent: {}
+[4.536597] (-) TimerEvent: {}
+[4.637175] (-) TimerEvent: {}
+[4.737756] (-) TimerEvent: {}
+[4.796556] (nash_swarm) StdoutLine: {'line': b'Installing game_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm\n'}
+[4.797388] (nash_swarm) StdoutLine: {'line': b'Installing monitor_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm\n'}
+[4.797943] (nash_swarm) StdoutLine: {'line': b'Installing robot_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm\n'}
+[4.798514] (nash_swarm) StdoutLine: {'line': b'Installing sim_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm\n'}
+[4.799778] (nash_swarm) StdoutLine: {'line': b"writing list of installed files to '/home/hs/nash_ws/build/nash_swarm/install.log'\n"}
+[4.837973] (-) TimerEvent: {}
+[4.907838] (nash_swarm) CommandEnded: {'returncode': 0}
+[4.938656] (-) TimerEvent: {}
+[4.948851] (nash_swarm) JobEnded: {'identifier': 'nash_swarm', 'rc': 0}
+[4.950749] (-) EventReactorShutdown: {}

@@ -1,0 +1,35 @@
+[1.964s] Invoking command in '/home/hs/nash_ws/src/nash_swarm': PYTHONPATH=/home/hs/nash_ws/build/nash_swarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nash_swarm build --build-base /home/hs/nash_ws/build/nash_swarm/build install --record /home/hs/nash_ws/build/nash_swarm/install.log --single-version-externally-managed install_data
+[3.029s] running egg_info
+[3.104s] writing ../../build/nash_swarm/nash_swarm.egg-info/PKG-INFO
+[3.106s] writing dependency_links to ../../build/nash_swarm/nash_swarm.egg-info/dependency_links.txt
+[3.107s] writing entry points to ../../build/nash_swarm/nash_swarm.egg-info/entry_points.txt
+[3.107s] writing requirements to ../../build/nash_swarm/nash_swarm.egg-info/requires.txt
+[3.108s] writing top-level names to ../../build/nash_swarm/nash_swarm.egg-info/top_level.txt
+[3.246s] reading manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+[3.251s] writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+[3.252s] running build
+[3.253s] running build_py
+[3.253s] copying nash_swarm/game_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.254s] copying nash_swarm/__init__.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.255s] copying nash_swarm/sim_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.256s] copying nash_swarm/core.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.257s] copying nash_swarm/monitor_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.258s] copying nash_swarm/robot_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[3.259s] running install
+[3.281s] running install_lib
+[3.347s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/monitor_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[3.349s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/monitor_node.py to monitor_node.cpython-310.pyc
+[3.355s] running install_data
+[3.356s] copying resource/nash_swarm -> /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages
+[3.357s] copying package.xml -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm
+[3.359s] copying launch/demo.launch.py -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch
+[3.359s] running install_egg_info
+[3.426s] removing '/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm-0.1.0-py3.10.egg-info' (and everything under it)
+[3.426s] Copying ../../build/nash_swarm/nash_swarm.egg-info to /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm-0.1.0-py3.10.egg-info
+[3.430s] running install_scripts
+[3.927s] Installing game_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[3.927s] Installing monitor_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[3.928s] Installing robot_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[3.929s] Installing sim_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[3.930s] writing list of installed files to '/home/hs/nash_ws/build/nash_swarm/install.log'
+[4.033s] Invoked command in '/home/hs/nash_ws/src/nash_swarm' returned '0': PYTHONPATH=/home/hs/nash_ws/build/nash_swarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nash_swarm build --build-base /home/hs/nash_ws/build/nash_swarm/build install --record /home/hs/nash_ws/build/nash_swarm/install.log --single-version-externally-managed install_data

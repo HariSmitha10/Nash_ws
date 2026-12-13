@@ -1,0 +1,50 @@
+[3.229s] Invoking command in '/home/hs/nash_ws/src/nash_swarm': PYTHONPATH=/home/hs/nash_ws/build/nash_swarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nash_swarm build --build-base /home/hs/nash_ws/build/nash_swarm/build install --record /home/hs/nash_ws/build/nash_swarm/install.log --single-version-externally-managed install_data
+[4.003s] running egg_info
+[4.052s] creating ../../build/nash_swarm/nash_swarm.egg-info
+[4.053s] writing ../../build/nash_swarm/nash_swarm.egg-info/PKG-INFO
+[4.054s] writing dependency_links to ../../build/nash_swarm/nash_swarm.egg-info/dependency_links.txt
+[4.054s] writing entry points to ../../build/nash_swarm/nash_swarm.egg-info/entry_points.txt
+[4.055s] writing requirements to ../../build/nash_swarm/nash_swarm.egg-info/requires.txt
+[4.056s] writing top-level names to ../../build/nash_swarm/nash_swarm.egg-info/top_level.txt
+[4.056s] writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+[4.177s] reading manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+[4.182s] writing manifest file '../../build/nash_swarm/nash_swarm.egg-info/SOURCES.txt'
+[4.182s] running build
+[4.183s] running build_py
+[4.183s] creating /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.184s] copying nash_swarm/game_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.185s] copying nash_swarm/__init__.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.185s] copying nash_swarm/sim_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.186s] copying nash_swarm/core.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.187s] copying nash_swarm/monitor_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.187s] copying nash_swarm/robot_node.py -> /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm
+[4.189s] running install
+[4.207s] running install_lib
+[4.256s] creating /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.257s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/game_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.257s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/__init__.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.258s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/sim_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.258s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/core.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.259s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/monitor_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.259s] copying /home/hs/nash_ws/build/nash_swarm/build/lib/nash_swarm/robot_node.py -> /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm
+[4.260s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/game_node.py to game_node.cpython-310.pyc
+[4.264s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/__init__.py to __init__.cpython-310.pyc
+[4.264s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/sim_node.py to sim_node.cpython-310.pyc
+[4.267s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/core.py to core.cpython-310.pyc
+[4.272s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/monitor_node.py to monitor_node.cpython-310.pyc
+[4.276s] byte-compiling /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm/robot_node.py to robot_node.cpython-310.pyc
+[4.279s] running install_data
+[4.280s] creating /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages
+[4.281s] copying resource/nash_swarm -> /home/hs/nash_ws/install/nash_swarm/share/ament_index/resource_index/packages
+[4.282s] copying package.xml -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm
+[4.282s] creating /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch
+[4.283s] copying launch/demo.launch.py -> /home/hs/nash_ws/install/nash_swarm/share/nash_swarm/launch
+[4.283s] running install_egg_info
+[4.339s] Copying ../../build/nash_swarm/nash_swarm.egg-info to /home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages/nash_swarm-0.1.0-py3.10.egg-info
+[4.341s] running install_scripts
+[4.795s] Installing game_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[4.796s] Installing monitor_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[4.796s] Installing robot_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[4.797s] Installing sim_node script to /home/hs/nash_ws/install/nash_swarm/lib/nash_swarm
+[4.798s] writing list of installed files to '/home/hs/nash_ws/build/nash_swarm/install.log'
+[4.906s] Invoked command in '/home/hs/nash_ws/src/nash_swarm' returned '0': PYTHONPATH=/home/hs/nash_ws/build/nash_swarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hs/nash_ws/install/nash_swarm/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nash_swarm build --build-base /home/hs/nash_ws/build/nash_swarm/build install --record /home/hs/nash_ws/build/nash_swarm/install.log --single-version-externally-managed install_data

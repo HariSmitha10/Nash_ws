@@ -1,0 +1,5 @@
+[console_scripts]
+game_node = nash_swarm.game_node:main
+monitor_node = nash_swarm.monitor_node:main
+robot_node = nash_swarm.robot_node:main
+sim_node = nash_swarm.sim_node:main
