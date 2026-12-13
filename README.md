@@ -1,6 +1,7 @@
 # Nash Task Allocation with EKF State Estimation for a TurtleBot-style Swarm (ROS 2 Humble)
 
-A small ROS 2 demo that combines **state estimation** and **game theory** for multi-robot formation control. Three differential-drive robots (TurtleBot3-class kinematics) each estimate their own pose with an **Extended Kalman Filter** and then play a **congestion game** to decide which formation slot each one takes. The game is replayed whenever the formation changes.
+The project simulates three differential-drive robots, each maintaining an independent pose estimate using an Extended Kalman Filter with noisy odometry and landmark-based measurements. On top of this, I implemented a congestion game with best-response dynamics to allocate three robots among four formation slots. The formation centre follows a predefined trajectory and switches between diamond and line configurations, requiring the robots to adapt their slot assignments.
+I developed this project to explore the intersection of state estimation, multi-robot coordination and game theory, particularly in the context of swarm robotics.
 
 Name: Hari Smitha S, Department of Electronics and Telecommunication Engineering, Ramaiah Institute of Technology
 
