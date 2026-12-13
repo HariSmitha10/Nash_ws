@@ -4,6 +4,7 @@ The project simulates three differential-drive robots, each maintaining an indep
 I developed this project to explore the intersection of state estimation, multi-robot coordination and game theory, particularly in the context of swarm robotics.
 
 Name: Hari Smitha S, Department of Electronics and Telecommunication Engineering, Ramaiah Institute of Technology
+
 Screen Recording link - https://drive.google.com/drive/folders/1Ck6QKEqbg66ANbvTMy1hl_w2OtWfjA4R?usp=sharing
 
 ## What happens in the demo
